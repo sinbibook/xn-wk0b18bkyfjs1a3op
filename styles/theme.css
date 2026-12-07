@@ -1,0 +1,12 @@
+/* CDN Fonts */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Noto+Serif+KR&family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap');
+
+/* CSS Variables */
+:root {
+  --font-ko-main: 'Pretendard', sans-serif;
+  --font-ko-sub: 'Pretendard', sans-serif;
+  --font-en-main: 'Cinzel';
+  --color-primary: #FFFFFF;
+  --color-secondary: #947D57;
+}
